@@ -1,6 +1,6 @@
 {
-  "daily_last_success": "2026-12-27T09:38:23Z",
+  "daily_last_success": "2026-12-28T10:35:50Z",
   "weekly_last_due_date": "2026-12-27",
   "monthly_complete_through": "2026-11",
-  "last_run_status": "degraded"
+  "last_run_status": "healthy"
 }
