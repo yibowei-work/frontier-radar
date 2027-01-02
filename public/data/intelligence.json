@@ -1,21 +1,20 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2027-01-01T10:27:55Z",
-    "generated_at_beijing": "2027-01-01 18:27",
+    "generated_at": "2027-01-02T09:44:27Z",
+    "generated_at_beijing": "2027-01-02 17:44",
     "run_status": "healthy",
     "active_modes": [
-      "daily",
-      "monthly"
+      "daily"
     ],
-    "window_start": "2026-11-30T16:00:00Z",
-    "window_end": "2027-01-01T10:27:55Z",
+    "window_start": "2026-12-30T09:44:27Z",
+    "window_end": "2027-01-02T09:44:27Z",
     "source_count": 27,
     "healthy_source_count": 27,
     "degraded_source_count": 0,
-    "new_or_checked_count": 312,
+    "new_or_checked_count": 44,
     "total_item_count": 1500,
-    "revision_count": 12,
+    "revision_count": 3,
     "weekly_last_due_date": "2026-12-27",
     "monthly_complete_through": "2026-12"
   },
@@ -48,6 +47,33 @@
       "revisions": []
     },
     {
+      "id": "ed52a5db2469ebea5006",
+      "title": "阿里巴巴 更新开源项目：qwen-code",
+      "summary": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.；主要语言：TypeScript；GitHub Stars：31,769；最近代码推送：2027-01-02T09:43:33Z。",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "source": "Qwen GitHub",
+      "source_id": "github-qwen",
+      "source_tier": "一手来源",
+      "company": "阿里巴巴",
+      "company_scale": "成熟企业",
+      "region": "中国",
+      "topic": "大模型",
+      "signal_type": "开源",
+      "published_at": "2027-01-02T09:43:33Z",
+      "first_seen_at": "2027-01-02T09:44:27Z",
+      "last_checked_at": "2027-01-02T09:44:27Z",
+      "matched_windows": [
+        "daily"
+      ],
+      "confidence": "高",
+      "verification_status": "官方一手源",
+      "why_it_matters": "开放程度会改变开发成本和生态位，可能催生新的集成工具、评测和垂直应用机会。",
+      "career_angle": "把模型能力翻译成用户任务、评测集和业务指标，构建可证明的产品判断力。",
+      "score": 95,
+      "content_hash": "7c11e5b734c3f193",
+      "revisions": []
+    },
+    {
       "id": "85238425bae6f17649af",
       "title": "阿里巴巴 更新开源项目：qwen-code",
       "summary": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.；主要语言：TypeScript；GitHub Stars：31,747；最近代码推送：2027-01-01T10:13:02Z。",
@@ -72,33 +98,6 @@
       "career_angle": "把模型能力翻译成用户任务、评测集和业务指标，构建可证明的产品判断力。",
       "score": 95,
       "content_hash": "7b5170b9cd8a6d7c",
-      "revisions": []
-    },
-    {
-      "id": "8f2e2bae40f9423975f4",
-      "title": "DeepSeek 更新开源项目：deepseek-harness",
-      "summary": "DeepSeek Harness: Everything is a Plugin.；主要语言：TypeScript；GitHub Stars：303,545；最近代码推送：2027-01-01T09:58:27Z。",
-      "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "source": "DeepSeek GitHub",
-      "source_id": "github-deepseek",
-      "source_tier": "一手来源",
-      "company": "DeepSeek",
-      "company_scale": "成长公司",
-      "region": "中国",
-      "topic": "大模型",
-      "signal_type": "开源",
-      "published_at": "2027-01-01T09:58:27Z",
-      "first_seen_at": "2027-01-01T10:27:55Z",
-      "last_checked_at": "2027-01-01T10:27:55Z",
-      "matched_windows": [
-        "daily"
-      ],
-      "confidence": "高",
-      "verification_status": "官方一手源",
-      "why_it_matters": "开放程度会改变开发成本和生态位，可能催生新的集成工具、评测和垂直应用机会。",
-      "career_angle": "把模型能力翻译成用户任务、评测集和业务指标，构建可证明的产品判断力。",
-      "score": 95,
-      "content_hash": "719528317d174545",
       "revisions": []
     },
     {
@@ -12386,30 +12385,30 @@
       ]
     },
     {
-      "id": "ad647739b8abe26ecb65",
-      "title": "MiniMax 更新开源项目：MiniMax-Code-MiniApps",
-      "summary": "We believe the Agent is evolving into the next-generation operating system (OS). In this paradigm shift, a plugin is no longer just a feature extension: a plugin is software, and a plugin is an app (a Mini App).；主要语言：JavaScript；GitHub Stars：114；最近代码推送：2027-01-01T07:07:28Z。",
-      "url": "https://github.com/MiniMax-AI/MiniMax-Code-MiniApps",
-      "source": "MiniMax GitHub",
-      "source_id": "github-minimax",
+      "id": "aaa8ce9691383fd40f10",
+      "title": "华为 更新开源项目：hyper-parallel",
+      "summary": "Ascend SuperPoD-Affinity Training Acceleration Framework.；主要语言：Python；GitHub Stars：235；最近代码推送：2027-01-02T05:43:00Z。",
+      "url": "https://github.com/mindspore-ai/hyper-parallel",
+      "source": "MindSpore GitHub",
+      "source_id": "github-mindspore",
       "source_tier": "一手来源",
-      "company": "MiniMax",
-      "company_scale": "成长公司",
+      "company": "华为",
+      "company_scale": "成熟企业",
       "region": "中国",
-      "topic": "大模型",
+      "topic": "开源生态",
       "signal_type": "开源",
-      "published_at": "2027-01-01T07:07:28Z",
-      "first_seen_at": "2027-01-01T10:27:55Z",
-      "last_checked_at": "2027-01-01T10:27:55Z",
+      "published_at": "2027-01-02T05:43:00Z",
+      "first_seen_at": "2027-01-02T09:44:27Z",
+      "last_checked_at": "2027-01-02T09:44:27Z",
       "matched_windows": [
         "daily"
       ],
       "confidence": "高",
       "verification_status": "官方一手源",
       "why_it_matters": "开放程度会改变开发成本和生态位，可能催生新的集成工具、评测和垂直应用机会。",
-      "career_angle": "把模型能力翻译成用户任务、评测集和业务指标，构建可证明的产品判断力。",
+      "career_angle": "研究开发者上手路径、文档与社区反馈，补强平台和开发者产品经验。",
       "score": 94,
-      "content_hash": "ff273371fd0c2fe0",
+      "content_hash": "6472e9a4b511d175",
       "revisions": []
     },
     {
@@ -20378,6 +20377,33 @@
       "revisions": []
     },
     {
+      "id": "a930aaeca298d61f2883",
+      "title": "百度 更新开源项目：Paddle-iluvatar",
+      "summary": "PaddlePaddle for Iluvatar GPU；主要语言：Cuda；GitHub Stars：2；最近代码推送：2027-01-01T22:08:59Z。",
+      "url": "https://github.com/PaddlePaddle/Paddle-iluvatar",
+      "source": "PaddlePaddle GitHub",
+      "source_id": "github-paddle",
+      "source_tier": "一手来源",
+      "company": "百度",
+      "company_scale": "成熟企业",
+      "region": "中国",
+      "topic": "开源生态",
+      "signal_type": "开源",
+      "published_at": "2027-01-01T22:08:59Z",
+      "first_seen_at": "2027-01-02T09:44:27Z",
+      "last_checked_at": "2027-01-02T09:44:27Z",
+      "matched_windows": [
+        "daily"
+      ],
+      "confidence": "高",
+      "verification_status": "官方一手源",
+      "why_it_matters": "开放程度会改变开发成本和生态位，可能催生新的集成工具、评测和垂直应用机会。",
+      "career_angle": "研究开发者上手路径、文档与社区反馈，补强平台和开发者产品经验。",
+      "score": 92,
+      "content_hash": "c834ca283ec10369",
+      "revisions": []
+    },
+    {
       "id": "50d538ab7daa57a78a8b",
       "title": "华为 更新开源项目：docs",
       "summary": "MindSpore document；主要语言：Jupyter Notebook；GitHub Stars：167；最近代码推送：2026-12-31T23:44:04Z。",
@@ -20402,87 +20428,6 @@
       "career_angle": "研究开发者上手路径、文档与社区反馈，补强平台和开发者产品经验。",
       "score": 92,
       "content_hash": "aeb70d725a7f3ac4",
-      "revisions": []
-    },
-    {
-      "id": "a08fa494dcf713cc289c",
-      "title": "华为 更新开源项目：akg",
-      "summary": "AKG (Auto Kernel Generator) is an optimizer for operators in Deep Learning Networks, which provides the ability to automatically fuse ops with specific patterns.；主要语言：Python；GitHub Stars：272；最近代码推送：2026-12-31T22:31:12Z。",
-      "url": "https://github.com/mindspore-ai/akg",
-      "source": "MindSpore GitHub",
-      "source_id": "github-mindspore",
-      "source_tier": "一手来源",
-      "company": "华为",
-      "company_scale": "成熟企业",
-      "region": "中国",
-      "topic": "开源生态",
-      "signal_type": "开源",
-      "published_at": "2026-12-31T22:31:12Z",
-      "first_seen_at": "2027-01-01T10:27:55Z",
-      "last_checked_at": "2027-01-01T10:27:55Z",
-      "matched_windows": [
-        "daily"
-      ],
-      "confidence": "高",
-      "verification_status": "官方一手源",
-      "why_it_matters": "开放程度会改变开发成本和生态位，可能催生新的集成工具、评测和垂直应用机会。",
-      "career_angle": "研究开发者上手路径、文档与社区反馈，补强平台和开发者产品经验。",
-      "score": 92,
-      "content_hash": "6802c9f3d17cc895",
-      "revisions": []
-    },
-    {
-      "id": "e1bb228b484cdb4e6451",
-      "title": "华为 更新开源项目：mindformers",
-      "summary": "主要语言：Python；GitHub Stars：5；最近代码推送：2026-12-31T22:30:50Z。",
-      "url": "https://github.com/mindspore-ai/mindformers",
-      "source": "MindSpore GitHub",
-      "source_id": "github-mindspore",
-      "source_tier": "一手来源",
-      "company": "华为",
-      "company_scale": "成熟企业",
-      "region": "中国",
-      "topic": "开源生态",
-      "signal_type": "开源",
-      "published_at": "2026-12-31T22:30:50Z",
-      "first_seen_at": "2027-01-01T10:27:55Z",
-      "last_checked_at": "2027-01-01T10:27:55Z",
-      "matched_windows": [
-        "daily"
-      ],
-      "confidence": "高",
-      "verification_status": "官方一手源",
-      "why_it_matters": "开放程度会改变开发成本和生态位，可能催生新的集成工具、评测和垂直应用机会。",
-      "career_angle": "研究开发者上手路径、文档与社区反馈，补强平台和开发者产品经验。",
-      "score": 92,
-      "content_hash": "887682bf321cb7b0",
-      "revisions": []
-    },
-    {
-      "id": "31ecb3402c2b1c1b1d4e",
-      "title": "字节跳动 更新开源项目：VeOmni",
-      "summary": "VeOmni: Scaling Any Modality Model Training with Model-Centric Distributed Recipe Zoo；主要语言：Python；GitHub Stars：2,365；最近代码推送：2026-12-31T22:30:36Z。",
-      "url": "https://github.com/ByteDance-Seed/VeOmni",
-      "source": "ByteDance Seed GitHub",
-      "source_id": "github-bytedance-seed",
-      "source_tier": "一手来源",
-      "company": "字节跳动",
-      "company_scale": "成熟企业",
-      "region": "中国",
-      "topic": "大模型",
-      "signal_type": "开源",
-      "published_at": "2026-12-31T22:30:36Z",
-      "first_seen_at": "2027-01-01T10:27:55Z",
-      "last_checked_at": "2027-01-01T10:27:55Z",
-      "matched_windows": [
-        "daily"
-      ],
-      "confidence": "高",
-      "verification_status": "官方一手源",
-      "why_it_matters": "开放程度会改变开发成本和生态位，可能催生新的集成工具、评测和垂直应用机会。",
-      "career_angle": "把模型能力翻译成用户任务、评测集和业务指标，构建可证明的产品判断力。",
-      "score": 92,
-      "content_hash": "958f0c8315c08911",
       "revisions": []
     },
     {
@@ -21812,6 +21757,33 @@
       "career_angle": "研究开发者上手路径、文档与社区反馈，补强平台和开发者产品经验。",
       "score": 92,
       "content_hash": "e547343e71013eb3",
+      "revisions": []
+    },
+    {
+      "id": "6f56a7933401ae002aa2",
+      "title": "Anthropic 更新开源项目：claude-code",
+      "summary": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natur…；主要语言：TypeScript；GitHub Stars：161,238；最近代码推送：2027-01-02T07:25:26Z。",
+      "url": "https://github.com/anthropics/claude-code",
+      "source": "Anthropic GitHub",
+      "source_id": "github-anthropic",
+      "source_tier": "一手来源",
+      "company": "Anthropic",
+      "company_scale": "成长公司",
+      "region": "北美",
+      "topic": "大模型",
+      "signal_type": "开源",
+      "published_at": "2027-01-02T07:25:26Z",
+      "first_seen_at": "2027-01-02T09:44:27Z",
+      "last_checked_at": "2027-01-02T09:44:27Z",
+      "matched_windows": [
+        "daily"
+      ],
+      "confidence": "高",
+      "verification_status": "官方一手源",
+      "why_it_matters": "开放程度会改变开发成本和生态位，可能催生新的集成工具、评测和垂直应用机会。",
+      "career_angle": "把模型能力翻译成用户任务、评测集和业务指标，构建可证明的产品判断力。",
+      "score": 91,
+      "content_hash": "b92d64a3377ffb47",
       "revisions": []
     },
     {
@@ -29607,6 +29579,60 @@
       ]
     },
     {
+      "id": "0bd9b10c075f8d6549f0",
+      "title": "MiniMax 更新开源项目：MFlashKV",
+      "summary": "主要语言：C++；GitHub Stars：3,567；最近代码推送：2027-01-01T16:48:43Z。",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "source": "MiniMax GitHub",
+      "source_id": "github-minimax",
+      "source_tier": "一手来源",
+      "company": "MiniMax",
+      "company_scale": "成长公司",
+      "region": "中国",
+      "topic": "大模型",
+      "signal_type": "开源",
+      "published_at": "2027-01-01T16:48:43Z",
+      "first_seen_at": "2027-01-02T09:44:27Z",
+      "last_checked_at": "2027-01-02T09:44:27Z",
+      "matched_windows": [
+        "daily"
+      ],
+      "confidence": "高",
+      "verification_status": "官方一手源",
+      "why_it_matters": "开放程度会改变开发成本和生态位，可能催生新的集成工具、评测和垂直应用机会。",
+      "career_angle": "把模型能力翻译成用户任务、评测集和业务指标，构建可证明的产品判断力。",
+      "score": 90,
+      "content_hash": "db9f74ac7838fa20",
+      "revisions": []
+    },
+    {
+      "id": "9ed77ff70304a04db04f",
+      "title": "华为 更新开源项目：docs",
+      "summary": "MindSpore document；主要语言：Jupyter Notebook；GitHub Stars：167；最近代码推送：2027-01-01T16:29:38Z。",
+      "url": "https://github.com/mindspore-ai/docs",
+      "source": "MindSpore GitHub",
+      "source_id": "github-mindspore",
+      "source_tier": "一手来源",
+      "company": "华为",
+      "company_scale": "成熟企业",
+      "region": "中国",
+      "topic": "开源生态",
+      "signal_type": "开源",
+      "published_at": "2027-01-01T16:29:38Z",
+      "first_seen_at": "2027-01-02T09:44:27Z",
+      "last_checked_at": "2027-01-02T09:44:27Z",
+      "matched_windows": [
+        "daily"
+      ],
+      "confidence": "高",
+      "verification_status": "官方一手源",
+      "why_it_matters": "开放程度会改变开发成本和生态位，可能催生新的集成工具、评测和垂直应用机会。",
+      "career_angle": "研究开发者上手路径、文档与社区反馈，补强平台和开发者产品经验。",
+      "score": 90,
+      "content_hash": "7c7e5be6deb28705",
+      "revisions": []
+    },
+    {
       "id": "0c54737d0f1d9cc99ba0",
       "title": "Anthropic 更新开源项目：claude-plugins-official",
       "summary": "Official, Anthropic-managed directory of high quality Claude Code Plugins.；主要语言：Python；GitHub Stars：51,053；最近代码推送：2027-01-01T06:00:23Z。",
@@ -33212,6 +33238,60 @@
       "revisions": []
     },
     {
+      "id": "400ca66432b8cf48f7fd",
+      "title": "阿里巴巴 更新开源项目：qwen-code-docs",
+      "summary": "A documentation translation tool specifically designed for Qwen Code；主要语言：MDX；GitHub Stars：77；最近代码推送：2027-01-01T14:40:24Z。",
+      "url": "https://github.com/QwenLM/qwen-code-docs",
+      "source": "Qwen GitHub",
+      "source_id": "github-qwen",
+      "source_tier": "一手来源",
+      "company": "阿里巴巴",
+      "company_scale": "成熟企业",
+      "region": "中国",
+      "topic": "大模型",
+      "signal_type": "开源",
+      "published_at": "2027-01-01T14:40:24Z",
+      "first_seen_at": "2027-01-02T09:44:27Z",
+      "last_checked_at": "2027-01-02T09:44:27Z",
+      "matched_windows": [
+        "daily"
+      ],
+      "confidence": "高",
+      "verification_status": "官方一手源",
+      "why_it_matters": "开放程度会改变开发成本和生态位，可能催生新的集成工具、评测和垂直应用机会。",
+      "career_angle": "把模型能力翻译成用户任务、评测集和业务指标，构建可证明的产品判断力。",
+      "score": 89,
+      "content_hash": "c7f1374cf57a4581",
+      "revisions": []
+    },
+    {
+      "id": "f17dcb9b7a0a521b0430",
+      "title": "MiniMax 更新开源项目：minimax-code",
+      "summary": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints；主要语言：TypeScript；GitHub Stars：4,541；最近代码推送：2027-01-01T12:57:40Z。",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "source": "MiniMax GitHub",
+      "source_id": "github-minimax",
+      "source_tier": "一手来源",
+      "company": "MiniMax",
+      "company_scale": "成长公司",
+      "region": "中国",
+      "topic": "大模型",
+      "signal_type": "开源",
+      "published_at": "2027-01-01T12:57:40Z",
+      "first_seen_at": "2027-01-02T09:44:27Z",
+      "last_checked_at": "2027-01-02T09:44:27Z",
+      "matched_windows": [
+        "daily"
+      ],
+      "confidence": "高",
+      "verification_status": "官方一手源",
+      "why_it_matters": "开放程度会改变开发成本和生态位，可能催生新的集成工具、评测和垂直应用机会。",
+      "career_angle": "把模型能力翻译成用户任务、评测集和业务指标，构建可证明的产品判断力。",
+      "score": 89,
+      "content_hash": "dde7f8406b9585e7",
+      "revisions": []
+    },
+    {
       "id": "4e72bee590723e7c6bf0",
       "title": "Anthropic 更新开源项目：oss-scanner",
       "summary": "主要语言：Dockerfile；GitHub Stars：2,202；最近代码推送：2026-12-30T03:20:55Z。",
@@ -36064,6 +36144,93 @@
       "revisions": []
     },
     {
+      "id": "ebfb02322b3a0360e628",
+      "title": "Anthropic 更新开源项目：terraform-provider-anthropic",
+      "summary": "主要语言：Go；GitHub Stars：86；最近代码推送：2027-01-01T23:19:16Z。",
+      "url": "https://github.com/anthropics/terraform-provider-anthropic",
+      "source": "Anthropic GitHub",
+      "source_id": "github-anthropic",
+      "source_tier": "一手来源",
+      "company": "Anthropic",
+      "company_scale": "成长公司",
+      "region": "北美",
+      "topic": "大模型",
+      "signal_type": "开源",
+      "published_at": "2027-01-01T23:19:16Z",
+      "first_seen_at": "2027-01-02T09:44:27Z",
+      "last_checked_at": "2027-01-02T09:44:27Z",
+      "matched_windows": [
+        "daily"
+      ],
+      "confidence": "高",
+      "verification_status": "官方一手源",
+      "why_it_matters": "开放程度会改变开发成本和生态位，可能催生新的集成工具、评测和垂直应用机会。",
+      "career_angle": "把模型能力翻译成用户任务、评测集和业务指标，构建可证明的产品判断力。",
+      "score": 88,
+      "content_hash": "cc79f51ce6d05678",
+      "revisions": []
+    },
+    {
+      "id": "5f1a1e73abc31bc840e9",
+      "title": "Anthropic 更新开源项目：oss-scanner",
+      "summary": "主要语言：Dockerfile；GitHub Stars：2,223；最近代码推送：2027-01-01T22:07:51Z。",
+      "url": "https://github.com/anthropics/oss-scanner",
+      "source": "Anthropic GitHub",
+      "source_id": "github-anthropic",
+      "source_tier": "一手来源",
+      "company": "Anthropic",
+      "company_scale": "成长公司",
+      "region": "北美",
+      "topic": "大模型",
+      "signal_type": "开源",
+      "published_at": "2027-01-01T22:07:51Z",
+      "first_seen_at": "2027-01-02T09:44:27Z",
+      "last_checked_at": "2027-01-02T09:44:27Z",
+      "matched_windows": [
+        "daily"
+      ],
+      "confidence": "高",
+      "verification_status": "官方一手源",
+      "why_it_matters": "开放程度会改变开发成本和生态位，可能催生新的集成工具、评测和垂直应用机会。",
+      "career_angle": "把模型能力翻译成用户任务、评测集和业务指标，构建可证明的产品判断力。",
+      "score": 88,
+      "content_hash": "3a35e74fa258e941",
+      "revisions": []
+    },
+    {
+      "id": "8f2e2bae40f9423975f4",
+      "title": "DeepSeek 更新开源项目：deepseek-harness",
+      "summary": "DeepSeek Harness: Everything is a Plugin.；主要语言：TypeScript；GitHub Stars：303,934；最近代码推送：2027-01-01T09:58:27Z。",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "source": "DeepSeek GitHub",
+      "source_id": "github-deepseek",
+      "source_tier": "一手来源",
+      "company": "DeepSeek",
+      "company_scale": "成长公司",
+      "region": "中国",
+      "topic": "大模型",
+      "signal_type": "开源",
+      "published_at": "2027-01-01T09:58:27Z",
+      "first_seen_at": "2027-01-01T10:27:55Z",
+      "last_checked_at": "2027-01-02T09:44:27Z",
+      "matched_windows": [
+        "daily"
+      ],
+      "confidence": "高",
+      "verification_status": "复查有更新",
+      "why_it_matters": "开放程度会改变开发成本和生态位，可能催生新的集成工具、评测和垂直应用机会。",
+      "career_angle": "把模型能力翻译成用户任务、评测集和业务指标，构建可证明的产品判断力。",
+      "score": 88,
+      "content_hash": "dc6eec77d3212a49",
+      "revisions": [
+        {
+          "at": "2027-01-02T09:44:27Z",
+          "previous_title": "DeepSeek 更新开源项目：deepseek-harness",
+          "previous_summary": "DeepSeek Harness: Everything is a Plugin.；主要语言：TypeScript；GitHub Stars：303,545；最近代码推送：2027-01-01T09:58:27Z。"
+        }
+      ]
+    },
+    {
       "id": "1b7d45231469cd60fa75",
       "title": "Anthropic 更新开源项目：oss-scanner",
       "summary": "主要语言：Dockerfile；GitHub Stars：2,222；最近代码推送：2026-12-31T23:08:56Z。",
@@ -36088,33 +36255,6 @@
       "career_angle": "把模型能力翻译成用户任务、评测集和业务指标，构建可证明的产品判断力。",
       "score": 88,
       "content_hash": "3dd13f4b68cbe601",
-      "revisions": []
-    },
-    {
-      "id": "77bf1c1cc4b72d9971c9",
-      "title": "Anthropic 更新开源项目：buffa",
-      "summary": "Rust implementation of protobuf with editions support, JSON serialization, and zero-copy views；主要语言：Rust；GitHub Stars：1,013；最近代码推送：2026-12-31T22:55:58Z。",
-      "url": "https://github.com/anthropics/buffa",
-      "source": "Anthropic GitHub",
-      "source_id": "github-anthropic",
-      "source_tier": "一手来源",
-      "company": "Anthropic",
-      "company_scale": "成长公司",
-      "region": "北美",
-      "topic": "大模型",
-      "signal_type": "开源",
-      "published_at": "2026-12-31T22:55:58Z",
-      "first_seen_at": "2027-01-01T10:27:55Z",
-      "last_checked_at": "2027-01-01T10:27:55Z",
-      "matched_windows": [
-        "daily"
-      ],
-      "confidence": "高",
-      "verification_status": "官方一手源",
-      "why_it_matters": "开放程度会改变开发成本和生态位，可能催生新的集成工具、评测和垂直应用机会。",
-      "career_angle": "把模型能力翻译成用户任务、评测集和业务指标，构建可证明的产品判断力。",
-      "score": 88,
-      "content_hash": "44fb9e0427ad26ba",
       "revisions": []
     },
     {
@@ -39299,6 +39439,33 @@
       ]
     },
     {
+      "id": "ad647739b8abe26ecb65",
+      "title": "MiniMax 更新开源项目：MiniMax-Code-MiniApps",
+      "summary": "We believe the Agent is evolving into the next-generation operating system (OS). In this paradigm shift, a plugin is no longer just a feature extension: a plugin is software, and a plugin is an app (a Mini App).；主要语言：JavaScript；GitHub Stars：114；最近代码推送：2027-01-01T07:07:28Z。",
+      "url": "https://github.com/MiniMax-AI/MiniMax-Code-MiniApps",
+      "source": "MiniMax GitHub",
+      "source_id": "github-minimax",
+      "source_tier": "一手来源",
+      "company": "MiniMax",
+      "company_scale": "成长公司",
+      "region": "中国",
+      "topic": "大模型",
+      "signal_type": "开源",
+      "published_at": "2027-01-01T07:07:28Z",
+      "first_seen_at": "2027-01-01T10:27:55Z",
+      "last_checked_at": "2027-01-02T09:44:27Z",
+      "matched_windows": [
+        "daily"
+      ],
+      "confidence": "高",
+      "verification_status": "官方一手源",
+      "why_it_matters": "开放程度会改变开发成本和生态位，可能催生新的集成工具、评测和垂直应用机会。",
+      "career_angle": "把模型能力翻译成用户任务、评测集和业务指标，构建可证明的产品判断力。",
+      "score": 87,
+      "content_hash": "ff273371fd0c2fe0",
+      "revisions": []
+    },
+    {
       "id": "f40750f49da9e29817eb",
       "title": "Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent",
       "summary": "arXiv:2612.49170v1 Announce Type: new Abstract: Robot-Use Agents (RUAs) extend the agentic capabilities of large language models (LLMs) to robot manipulation, demonstrating promising generalization across objects, scenes, and robot embodiments. Existing RUAs generally follow an observe--think--act…",
@@ -40890,168 +41057,6 @@
       "score": 87,
       "content_hash": "88633885a5689200",
       "revisions": []
-    },
-    {
-      "id": "0ba466c656df7707a11b",
-      "title": "Token-Depth Aggregation: Reading Task Information from the Intermediate Layers of Frozen Language Models",
-      "summary": "arXiv:2612.49469v1 Announce Type: new Abstract: Aggregation modules combine the token representations of a frozen language model into one text vector, typically from its final layer. However, when a label is built from local information that is composed and aggregated across a text, this informatio…",
-      "url": "https://arxiv.org/abs/2612.49469",
-      "source": "arXiv AI & Robotics",
-      "source_id": "arxiv-ai-robotics",
-      "source_tier": "一手来源",
-      "company": "arXiv",
-      "company_scale": "研究机构",
-      "region": "全球",
-      "topic": "大模型",
-      "signal_type": "研究突破",
-      "published_at": "2027-01-01T05:00:00Z",
-      "first_seen_at": "2027-01-01T10:27:55Z",
-      "last_checked_at": "2027-01-01T10:27:55Z",
-      "matched_windows": [
-        "daily"
-      ],
-      "confidence": "高",
-      "verification_status": "官方一手源",
-      "why_it_matters": "技术可行性正在变化，但需要把实验指标与真实用户价值、成本和稳定性分开判断。",
-      "career_angle": "把模型能力翻译成用户任务、评测集和业务指标，构建可证明的产品判断力。",
-      "score": 87,
-      "content_hash": "ea82d2bf4667f299",
-      "revisions": []
-    },
-    {
-      "id": "9e0e86d8151b41c13d5d",
-      "title": "ScoutNVS: Learning Where to Look for Long-Context Real-Time View Synthesis",
-      "summary": "arXiv:2612.49472v1 Announce Type: new Abstract: Online novel view synthesis (NVS) renders a scene from a synthetic viewpoint using only the frames observed so far. When a camera operates continuously (e.g., AR/VR headsets or mobile robots) this context can grow long. Each new frame may reveal surfa…",
-      "url": "https://arxiv.org/abs/2612.49472",
-      "source": "arXiv AI & Robotics",
-      "source_id": "arxiv-ai-robotics",
-      "source_tier": "一手来源",
-      "company": "arXiv",
-      "company_scale": "研究机构",
-      "region": "全球",
-      "topic": "具身智能",
-      "signal_type": "研究突破",
-      "published_at": "2027-01-01T05:00:00Z",
-      "first_seen_at": "2027-01-01T10:27:55Z",
-      "last_checked_at": "2027-01-01T10:27:55Z",
-      "matched_windows": [
-        "daily"
-      ],
-      "confidence": "高",
-      "verification_status": "官方一手源",
-      "why_it_matters": "技术可行性正在变化，但需要把实验指标与真实用户价值、成本和稳定性分开判断。",
-      "career_angle": "关注软硬件协同、任务评测与真实场景数据闭环；这些经验比单一功能设计更稀缺。",
-      "score": 87,
-      "content_hash": "5fb7ecd8cc149d3f",
-      "revisions": []
-    },
-    {
-      "id": "034f48e450cbaf9799c6",
-      "title": "DistribINR: Multi-scale Distribution Modeling Through Implicit Neural Representation",
-      "summary": "arXiv:2612.49473v1 Announce Type: new Abstract: Implicit neural representations (INRs) are becoming an effective way of compactly representing large-scale scientific volume data. However, scientific analysis and visualization often ask where values or features of interest occur, yet point-wise INRs…",
-      "url": "https://arxiv.org/abs/2612.49473",
-      "source": "arXiv AI & Robotics",
-      "source_id": "arxiv-ai-robotics",
-      "source_tier": "一手来源",
-      "company": "arXiv",
-      "company_scale": "研究机构",
-      "region": "全球",
-      "topic": "AI 研究",
-      "signal_type": "研究突破",
-      "published_at": "2027-01-01T05:00:00Z",
-      "first_seen_at": "2027-01-01T10:27:55Z",
-      "last_checked_at": "2027-01-01T10:27:55Z",
-      "matched_windows": [
-        "daily"
-      ],
-      "confidence": "高",
-      "verification_status": "官方一手源",
-      "why_it_matters": "技术可行性正在变化，但需要把实验指标与真实用户价值、成本和稳定性分开判断。",
-      "career_angle": "先问“能解决哪个用户任务”，再把论文指标转成产品假设和验证计划。",
-      "score": 87,
-      "content_hash": "4a95a3e1a1b1bef5",
-      "revisions": []
-    },
-    {
-      "id": "17a7dc55fbd3da19b154",
-      "title": "Identifying Optimal Decisions from Local Information in Reinforcement Learning",
-      "summary": "arXiv:2612.49488v1 Announce Type: new Abstract: An action can change future state visitation without changing expected return under the reference continuation, yet become decisive after downstream policy improvement. We formalize decision observability in fully observed Markov decision processes (M…",
-      "url": "https://arxiv.org/abs/2612.49488",
-      "source": "arXiv AI & Robotics",
-      "source_id": "arxiv-ai-robotics",
-      "source_tier": "一手来源",
-      "company": "arXiv",
-      "company_scale": "研究机构",
-      "region": "全球",
-      "topic": "AI 研究",
-      "signal_type": "研究突破",
-      "published_at": "2027-01-01T05:00:00Z",
-      "first_seen_at": "2027-01-01T10:27:55Z",
-      "last_checked_at": "2027-01-01T10:27:55Z",
-      "matched_windows": [
-        "daily"
-      ],
-      "confidence": "高",
-      "verification_status": "官方一手源",
-      "why_it_matters": "技术可行性正在变化，但需要把实验指标与真实用户价值、成本和稳定性分开判断。",
-      "career_angle": "先问“能解决哪个用户任务”，再把论文指标转成产品假设和验证计划。",
-      "score": 87,
-      "content_hash": "030017260a063d8a",
-      "revisions": []
-    },
-    {
-      "id": "923a8f799598ef9b340a",
-      "title": "Physics Shaped by Loss: Learning and Using Physical Representations under Flow Matching and Noise Prediction",
-      "summary": "arXiv:2612.49493v1 Announce Type: new Abstract: Video generators learn internal representations of the physical world without explicit supervision on physical quantities, yet how training signals influence the acquisition and downstream use of this physical knowledge remains poorly understood. We p…",
-      "url": "https://arxiv.org/abs/2612.49493",
-      "source": "arXiv AI & Robotics",
-      "source_id": "arxiv-ai-robotics",
-      "source_tier": "一手来源",
-      "company": "arXiv",
-      "company_scale": "研究机构",
-      "region": "全球",
-      "topic": "AI 研究",
-      "signal_type": "研究突破",
-      "published_at": "2027-01-01T05:00:00Z",
-      "first_seen_at": "2027-01-01T10:27:55Z",
-      "last_checked_at": "2027-01-01T10:27:55Z",
-      "matched_windows": [
-        "daily"
-      ],
-      "confidence": "高",
-      "verification_status": "官方一手源",
-      "why_it_matters": "技术可行性正在变化，但需要把实验指标与真实用户价值、成本和稳定性分开判断。",
-      "career_angle": "先问“能解决哪个用户任务”，再把论文指标转成产品假设和验证计划。",
-      "score": 87,
-      "content_hash": "2282ed6246db16c2",
-      "revisions": []
-    },
-    {
-      "id": "e091bc18f0dfe7e57218",
-      "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
-      "summary": "arXiv:2612.49496v1 Announce Type: new Abstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never i…",
-      "url": "https://arxiv.org/abs/2612.49496",
-      "source": "arXiv AI & Robotics",
-      "source_id": "arxiv-ai-robotics",
-      "source_tier": "一手来源",
-      "company": "arXiv",
-      "company_scale": "研究机构",
-      "region": "全球",
-      "topic": "AI Agent",
-      "signal_type": "研究突破",
-      "published_at": "2027-01-01T05:00:00Z",
-      "first_seen_at": "2027-01-01T10:27:55Z",
-      "last_checked_at": "2027-01-01T10:27:55Z",
-      "matched_windows": [
-        "daily"
-      ],
-      "confidence": "高",
-      "verification_status": "官方一手源",
-      "why_it_matters": "技术可行性正在变化，但需要把实验指标与真实用户价值、成本和稳定性分开判断。",
-      "career_angle": "练习定义任务成功率、人工接管率和失败兜底，形成一份可复用的 Agent 评测框架。",
-      "score": 87,
-      "content_hash": "b47a43a64c37302b",
-      "revisions": []
     }
   ],
   "sources": [
@@ -41061,21 +41066,21 @@
       "status": "ok",
       "kind": "RSS",
       "fetched": 10,
-      "matched": 10,
-      "latest_item_at": "2026-12-22T00:00:00Z",
+      "matched": 0,
+      "latest_item_at": null,
       "etag": "W/\"6b2ad62c-26e6\"",
-      "duration_ms": 254
+      "duration_ms": 267
     },
     {
       "id": "arxiv-ai-robotics",
       "name": "arXiv AI & Robotics",
       "status": "ok",
       "kind": "RSS",
-      "fetched": 882,
-      "matched": 80,
-      "latest_item_at": "2027-01-01T05:00:00Z",
-      "etag": "089101ed4f5c0ad58cf71cfb3ce8baaa730477f2c47e563f8f4e962baa2429cf",
-      "duration_ms": 288
+      "fetched": 0,
+      "matched": 0,
+      "latest_item_at": null,
+      "etag": "7c637fd5aba3e97c6b7cef3be4f0c486e8ad89a5bc9a1a9583ea0878215875d2",
+      "duration_ms": 162
     },
     {
       "id": "aws-ml",
@@ -41083,10 +41088,10 @@
       "status": "ok",
       "kind": "RSS",
       "fetched": 20,
-      "matched": 20,
+      "matched": 5,
       "latest_item_at": "2026-12-31T17:56:15Z",
       "etag": null,
-      "duration_ms": 232
+      "duration_ms": 215
     },
     {
       "id": "boston-dynamics",
@@ -41097,7 +41102,7 @@
       "matched": 0,
       "latest_item_at": null,
       "etag": null,
-      "duration_ms": 516
+      "duration_ms": 471
     },
     {
       "id": "github-01-ai",
@@ -41107,7 +41112,7 @@
       "fetched": 13,
       "matched": 0,
       "latest_item_at": null,
-      "duration_ms": 558
+      "duration_ms": 306
     },
     {
       "id": "github-1x",
@@ -41117,7 +41122,7 @@
       "fetched": 1,
       "matched": 0,
       "latest_item_at": null,
-      "duration_ms": 409
+      "duration_ms": 244
     },
     {
       "id": "github-agibot",
@@ -41127,7 +41132,7 @@
       "fetched": 54,
       "matched": 5,
       "latest_item_at": "2026-12-31T05:58:24Z",
-      "duration_ms": 955
+      "duration_ms": 581
     },
     {
       "id": "github-anthropic",
@@ -41136,8 +41141,8 @@
       "kind": "GitHub",
       "fetched": 100,
       "matched": 5,
-      "latest_item_at": "2027-01-01T06:00:23Z",
-      "duration_ms": 1315
+      "latest_item_at": "2027-01-02T07:25:26Z",
+      "duration_ms": 1035
     },
     {
       "id": "github-bytedance-seed",
@@ -41145,9 +41150,9 @@
       "status": "ok",
       "kind": "GitHub",
       "fetched": 67,
-      "matched": 5,
+      "matched": 1,
       "latest_item_at": "2026-12-31T22:30:36Z",
-      "duration_ms": 1058
+      "duration_ms": 562
     },
     {
       "id": "github-deepseek",
@@ -41155,9 +41160,9 @@
       "status": "ok",
       "kind": "GitHub",
       "fetched": 47,
-      "matched": 5,
+      "matched": 2,
       "latest_item_at": "2027-01-01T09:58:27Z",
-      "duration_ms": 949
+      "duration_ms": 486
     },
     {
       "id": "github-galaxea",
@@ -41167,7 +41172,7 @@
       "fetched": 13,
       "matched": 0,
       "latest_item_at": null,
-      "duration_ms": 570
+      "duration_ms": 263
     },
     {
       "id": "github-mindspore",
@@ -41176,8 +41181,8 @@
       "kind": "GitHub",
       "fetched": 23,
       "matched": 5,
-      "latest_item_at": "2026-12-31T23:44:04Z",
-      "duration_ms": 716
+      "latest_item_at": "2027-01-02T05:43:00Z",
+      "duration_ms": 405
     },
     {
       "id": "github-minimax",
@@ -41185,9 +41190,9 @@
       "status": "ok",
       "kind": "GitHub",
       "fetched": 45,
-      "matched": 5,
-      "latest_item_at": "2027-01-01T07:07:28Z",
-      "duration_ms": 962
+      "matched": 4,
+      "latest_item_at": "2027-01-01T16:48:43Z",
+      "duration_ms": 495
     },
     {
       "id": "github-mistral",
@@ -41195,9 +41200,9 @@
       "status": "ok",
       "kind": "GitHub",
       "fetched": 30,
-      "matched": 5,
+      "matched": 2,
       "latest_item_at": "2026-12-30T23:56:17Z",
-      "duration_ms": 870
+      "duration_ms": 434
     },
     {
       "id": "github-paddle",
@@ -41205,9 +41210,9 @@
       "status": "ok",
       "kind": "GitHub",
       "fetched": 100,
-      "matched": 5,
-      "latest_item_at": "2026-12-31T22:09:10Z",
-      "duration_ms": 1251
+      "matched": 4,
+      "latest_item_at": "2027-01-01T22:08:59Z",
+      "duration_ms": 982
     },
     {
       "id": "github-physical-intelligence",
@@ -41217,7 +41222,7 @@
       "fetched": 10,
       "matched": 0,
       "latest_item_at": null,
-      "duration_ms": 1226
+      "duration_ms": 316
     },
     {
       "id": "github-qwen",
@@ -41225,9 +41230,9 @@
       "status": "ok",
       "kind": "GitHub",
       "fetched": 62,
-      "matched": 5,
-      "latest_item_at": "2027-01-01T10:13:02Z",
-      "duration_ms": 1296
+      "matched": 3,
+      "latest_item_at": "2027-01-02T09:43:33Z",
+      "duration_ms": 548
     },
     {
       "id": "github-stepfun",
@@ -41235,9 +41240,9 @@
       "status": "ok",
       "kind": "GitHub",
       "fetched": 35,
-      "matched": 2,
-      "latest_item_at": "2026-12-22T11:45:44Z",
-      "duration_ms": 834
+      "matched": 0,
+      "latest_item_at": null,
+      "duration_ms": 380
     },
     {
       "id": "github-tencent-hunyuan",
@@ -41245,9 +41250,9 @@
       "status": "ok",
       "kind": "GitHub",
       "fetched": 100,
-      "matched": 5,
+      "matched": 4,
       "latest_item_at": "2026-12-31T02:50:15Z",
-      "duration_ms": 1309
+      "duration_ms": 1032
     },
     {
       "id": "github-unitree",
@@ -41255,9 +41260,9 @@
       "status": "ok",
       "kind": "GitHub",
       "fetched": 63,
-      "matched": 5,
+      "matched": 3,
       "latest_item_at": "2026-12-31T10:17:36Z",
-      "duration_ms": 952
+      "duration_ms": 679
     },
     {
       "id": "google-research",
@@ -41265,10 +41270,10 @@
       "status": "ok",
       "kind": "RSS",
       "fetched": 100,
-      "matched": 12,
-      "latest_item_at": "2026-12-23T15:21:00Z",
+      "matched": 0,
+      "latest_item_at": null,
       "etag": null,
-      "duration_ms": 341
+      "duration_ms": 479
     },
     {
       "id": "hugging-face",
@@ -41276,10 +41281,10 @@
       "status": "ok",
       "kind": "RSS",
       "fetched": 100,
-      "matched": 28,
-      "latest_item_at": "2026-12-30T00:00:00Z",
-      "etag": "W/\"7ad8-1qoV/hgOZ6/+GXrBOdYAhPbKTJY\"",
-      "duration_ms": 187
+      "matched": 1,
+      "latest_item_at": "2026-12-31T00:00:00Z",
+      "etag": "W/\"7ad8-JGR7aizZWMpFYv0mc1qzmqWLgJA\"",
+      "duration_ms": 110
     },
     {
       "id": "microsoft-ai",
@@ -41287,10 +41292,10 @@
       "status": "ok",
       "kind": "RSS",
       "fetched": 10,
-      "matched": 2,
-      "latest_item_at": "2026-12-03T18:08:41Z",
+      "matched": 0,
+      "latest_item_at": null,
       "etag": "W/\"22474d0dccfbf7390fbe71903e0faff9\"",
-      "duration_ms": 105
+      "duration_ms": 158
     },
     {
       "id": "microsoft-research",
@@ -41298,10 +41303,10 @@
       "status": "ok",
       "kind": "RSS",
       "fetched": 10,
-      "matched": 3,
-      "latest_item_at": "2026-12-14T17:01:03Z",
+      "matched": 0,
+      "latest_item_at": null,
       "etag": "\"2bd81c07258adc8dddb98b54ee44dc93\"",
-      "duration_ms": 390
+      "duration_ms": 234
     },
     {
       "id": "nvidia-developer",
@@ -41309,10 +41314,10 @@
       "status": "ok",
       "kind": "RSS",
       "fetched": 100,
-      "matched": 41,
-      "latest_item_at": "2026-12-21T21:03:59Z",
+      "matched": 0,
+      "latest_item_at": null,
       "etag": "\"b96bfe2ecf0662859c6cf932db9eb979\"",
-      "duration_ms": 216
+      "duration_ms": 138
     },
     {
       "id": "nvidia-robotics",
@@ -41323,7 +41328,7 @@
       "matched": 0,
       "latest_item_at": null,
       "etag": "W/\"6b368ee3-44d36\"",
-      "duration_ms": 241
+      "duration_ms": 405
     },
     {
       "id": "openai-news",
@@ -41331,10 +41336,10 @@
       "status": "ok",
       "kind": "RSS",
       "fetched": 1492,
-      "matched": 59,
-      "latest_item_at": "2026-12-23T00:00:00Z",
+      "matched": 0,
+      "latest_item_at": null,
       "etag": null,
-      "duration_ms": 214
+      "duration_ms": 156
     }
   ]
 }
